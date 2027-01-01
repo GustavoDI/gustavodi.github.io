@@ -3,32 +3,120 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gustavo · Apps móviles</title>
-<meta name="description" content="Portafolio de aplicaciones móviles hechas por Gustavo.">
+<title>Gustavo Díaz · Desarrollador de apps</title>
+<meta name="description" content="Gustavo Díaz desarrolla aplicaciones móviles y web para negocios, de la idea a la tienda. PurePDF está en Google Play.">
+<meta name="theme-color" content="#10141f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 32'%3E%3Crect width='64' height='32' fill='%2310141f'/%3E%3Cpath d='M32 16C40 4 58 4 58 16S40 28 32 16 24 4 6 16s18 12 26 0Z' fill='none' stroke='%23e4b04a' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="estilo.css">
+<link rel="preload" href="fonts/lexend-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 </head>
 <body>
-<header><h1>Apps simples,<br>que respetan tus datos.</h1>
-<p>Soy Gustavo y desarrollo aplicaciones móviles con Flutter. Estos son mis proyectos.</p></header>
-<main class="apps"><article class="app">
-<img src="img/purepdf.png" alt="Ícono de Pure PDF" width="72" height="72">
-<h2>Pure PDF</h2>
-<p>Lector de PDF simple y ágil: lee, destaca, completa formularios y toma notas.</p>
-<span class="estado">Disponible en Google Play</span>
-<a class="enlace" href="https://play.google.com/store/apps/details?id=com.purepdf.pure_pdf">Ver en Google Play →</a>
-</article><article class="app">
-<img src="img/appfinanzas.png" alt="Ícono de App Finanzas" width="72" height="72">
-<h2>App Finanzas</h2>
-<p>Gastos, cuotas, cuentas fijas y presupuesto en pesos chilenos. Tus datos cifrados en tu teléfono.</p>
-<span class="estado">Próxima a beta</span>
-<a class="enlace" href="appfinanzas/">Conocer más →</a>
-</article><article class="app">
-<img src="img/puresheets.svg" alt="Ícono de PureSheets" width="72" height="72">
-<h2>PureSheets</h2>
-<p>Visor y editor liviano de planillas .xlsx y .csv, sin publicidad y sin rastreo.</p>
-<span class="estado">En desarrollo</span>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
 
-</article></main>
-<footer>Contacto: <a href="mailto:gustavodiazdev@gmail.com">gustavodiazdev@gmail.com</a> · <a href="https://github.com/GustavoDI">GitHub</a></footer>
+<div class="sitio">
+<aside class="lateral">
+<svg class="marca" viewBox="0 0 64 32" role="img" aria-label="Símbolo de infinito"><path d="M32 16C40 4 58 4 58 16S40 28 32 16 24 4 6 16s18 12 26 0Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg>
+<div>
+<p class="nombre">Gustavo Díaz</p>
+<p class="rol">Ingeniero informático e industrial. Apps móviles y web para negocios.</p>
+</div>
+<div class="espectro" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<nav aria-label="Secciones">
+<ul>
+<li><a href="#proyectos">Proyectos</a></li>
+<li><a href="#como-trabajo">Cómo trabajo</a></li>
+<li><a href="#servicios">Servicios</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+</aside>
+
+<main class="lectura" id="contenido">
+<section aria-labelledby="titulo">
+<h1 id="titulo">Apps para negocios, de la idea a la tienda.</h1>
+<p class="destacado">Diseño, dirijo y publico aplicaciones móviles y web. Yo decido qué se construye y cómo. Agentes de IA escriben el código bajo mis reglas y yo reviso cada entrega.</p>
+<p>Tengo una app en Google Play, otra en prueba cerrada y dos más en camino. Todas parten de un problema concreto y de una regla que no negocio: los datos de quien usa la app son de esa persona.</p>
+</section>
+
+<section id="proyectos" aria-labelledby="t-proyectos">
+<h2 id="t-proyectos">Proyectos</h2>
+<ul class="proyectos">
+<li class="proyecto">
+<h3>PurePDF <span class="estado publicada">Publicada en Google Play</span></h3>
+<p>Lector de PDF sin anuncios. Lee, destaca, completa formularios y toma notas.</p>
+<a class="enlace" href="https://play.google.com/store/apps/details?id=com.purepdf.pure_pdf">Ver en Google Play</a>
+</li>
+<li class="proyecto">
+<h3>App Finanzas <span class="estado prueba">Prueba cerrada</span></h3>
+<p>Gastos, cuotas, cuentas fijas y presupuesto en pesos chilenos. Los datos quedan cifrados en el teléfono, sin servidores ni cuentas.</p>
+<a class="enlace" href="appfinanzas/">Conocer App Finanzas</a>
+</li>
+<li class="proyecto">
+<h3>teacerca.cl <span class="estado camino">En camino a producción</span></h3>
+<p>Plataforma web y móvil, para Android e iOS, pensada para el Programa de Integración Escolar (PIE).</p>
+<a class="enlace" href="https://teacerca.cl">Ir a teacerca.cl</a>
+</li>
+<li class="proyecto">
+<h3>PureSheets <span class="estado desarrollo">En desarrollo</span></h3>
+<p>Visor y editor liviano de planillas .xlsx y .csv, sin publicidad y sin rastreo.</p>
+</li>
+</ul>
+</section>
+
+<section id="como-trabajo" aria-labelledby="t-trabajo">
+<h2 id="t-trabajo">Cómo trabajo</h2>
+<p>Desarrollo con agentes de IA, y el resultado depende de qué tan bien se los dirige. Mi aporte es el criterio: qué problema resolver, qué límites respetar y cuándo algo no está listo.</p>
+<div class="reparto">
+<div>
+<h3>Lo decido yo</h3>
+<ul>
+<li>Reglas de negocio</li>
+<li>Arquitectura y datos</li>
+<li>Restricciones y estilo del código</li>
+<li>Qué se publica y qué no</li>
+</ul>
+</div>
+<div>
+<h3>Lo hace el agente</h3>
+<ul>
+<li>Escribe el código</li>
+<li>Propone pruebas y correcciones</li>
+<li>Redacta borradores de documentación</li>
+<li>Todo pasa por mi revisión</li>
+</ul>
+</div>
+</div>
+<p>Vengo de la operación. Trabajo en ciberseguridad en un SOC, con Microsoft Sentinel, Defender y KQL, y entre 2018 y 2020 tuve mis propios negocios: Aguas Oeste, La Paleta Dulce Artesanal y una distribuidora. Por eso pienso en costos, clientes y seguridad desde el primer día.</p>
+<p>Conozco lo que exige Google Play para publicar: políticas, privacidad, prueba cerrada y mantención.</p>
+</section>
+
+<section id="servicios" aria-labelledby="t-servicios">
+<h2 id="t-servicios">Servicios</h2>
+<dl class="servicios">
+<div><dt>Apps móviles a medida</dt><dd>Para Android, con versión iOS cuando el proyecto la necesita.</dd></div>
+<div><dt>Plataformas y paneles web</dt><dd>Lo que tu equipo usa a diario para administrar la operación.</dd></div>
+<div><dt>MVP para validar una idea</dt><dd>Una primera versión usable, antes de invertir en la definitiva.</dd></div>
+<div><dt>Automatización y seguridad</dt><dd>Procesos que se repiten, detecciones y respuestas automáticas.</dd></div>
+<div><dt>Publicación en Google Play</dt><dd>Ficha, política de privacidad, pruebas cerradas y lanzamiento.</dd></div>
+</dl>
+</section>
+
+<section id="contacto" aria-labelledby="t-contacto">
+<h2 id="t-contacto">Contacto</h2>
+<p>Si tienes una idea o un proyecto, cuéntamelo y vemos si calza.</p>
+<ul class="contacto">
+<li><span>Correo</span><a href="mailto:gustavodiazdev@gmail.com">gustavodiazdev@gmail.com</a></li>
+<li><span>LinkedIn</span><a href="https://www.linkedin.com/in/gustavo-andres-diaz-ianizsewski-b018b861/">gustavo-andres-diaz-ianizsewski</a></li>
+<li><span>GitHub</span><a href="https://github.com/GustavoDI">GustavoDI</a></li>
+</ul>
+</section>
+</main>
+</div>
+
+<footer>
+<p>Esta página no usa cookies ni analítica. Las tipografías, Lexend y Atkinson Hyperlegible, se sirven desde este mismo sitio.</p>
+<p>Gustavo Díaz, Santiago de Chile.</p>
+</footer>
 </body>
 </html>
